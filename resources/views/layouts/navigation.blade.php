@@ -16,6 +16,16 @@
                         {{ __('Dashboard') }}
                     </x-nav-link>
                 </div>
+                <div class="hidden space-x-8 sm:-my-px sm:ms-10 sm:flex">
+                    <x-nav-link :href="route('invitations.index')" :active="request()->routeIs('dashboard')">
+                        Invitations
+                    </x-nav-link>
+                </div>
+                <div class="hidden space-x-8 sm:-my-px sm:ms-10 sm:flex">
+                    <x-nav-link :href="route('shorturls.index')" :active="request()->routeIs('dashboard')">
+                        ShortUrls
+                    </x-nav-link>
+                </div>
             </div>
 
             <!-- Settings Dropdown -->
